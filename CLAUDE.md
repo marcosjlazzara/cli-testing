@@ -1,0 +1,8 @@
+# My First Project
+
+This is my first project where I am learning Git and how to use Claude Code.
+
+## About this project
+
+- Created to practice Git commands
+- Learning how to track changes with version control
