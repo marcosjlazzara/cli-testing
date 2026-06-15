@@ -6,3 +6,4 @@ This is my first project where I am learning Git and how to use Claude Code.
 
 - Created to practice Git commands
 - Learning how to track changes with version control
+- Practiced my first git commit
